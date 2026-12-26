@@ -16,7 +16,7 @@ text, tspan {white-space: pre;}
 <tspan x="390" y="48.85" class="cc">. </tspan><tspan class="key">Role</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">Researcher @ Symbiokinetics</tspan>
 <tspan x="390" y="67.69" class="cc">. </tspan><tspan class="key">Field</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Robotic platforms for healthcare</tspan>
 <tspan x="390" y="86.54" class="cc">. </tspan><tspan class="key">Study</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Pure Mathematics, UC Berkeley</tspan>
-<tspan x="390" y="105.38" class="cc">. </tspan><tspan class="key">Uptime</tspan>: <tspan class="cc" id="age_data_dots"></tspan><tspan class="value" id="age_data">3 years, 6 months, 0 days</tspan>
+<tspan x="390" y="105.38" class="cc">. </tspan><tspan class="key">Uptime</tspan>: <tspan class="cc" id="age_data_dots"></tspan><tspan class="value" id="age_data">3 years, 6 months, 7 days</tspan>
 <tspan x="390" y="124.23" class="cc">. </tspan>
 <tspan x="390" y="143.08" class="hdr">─ Languages</tspan><tspan class="cc"> ────────────────────────────────────────────────────</tspan>
 <tspan x="390" y="161.92" class="cc">. </tspan><tspan class="value">Python  C  C++  CUDA  Rust  TypeScript</tspan>
